@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Length 2561 >>
+stream
+BT /F2 20 Tf 54 742 Td (NAYEEM AHMED) Tj ET
+BT /F1 12 Tf 54 722 Td (Full-Stack Developer) Tj ET
+BT /F1 12 Tf 54 702 Td (hello@example.com  |  +880 1700 000000  |  Dhaka, Bangladesh  |  github.com/yourhandle) Tj ET
+
+BT /F3 12 Tf 54 662 Td (PROFILE) Tj ET
+BT /F1 12 Tf 54 642 Td (Full-stack developer with 8+ years building production web platforms across the) Tj ET
+BT /F1 12 Tf 54 622 Td (React/Next.js and Laravel/PHP ecosystems, deployed on AWS with Docker.) Tj ET
+
+BT /F3 12 Tf 54 582 Td (EXPERIENCE) Tj ET
+BT /F1 12 Tf 54 562 Td (Senior Full-Stack Engineer - Northwind Labs \(Remote\)            2023 - Present) Tj ET
+BT /F1 10 Tf 54 542 Td (  Architected a Laravel-to-event-pipeline processing 1M events/minute.) Tj ET
+BT /F1 10 Tf 54 522 Td (  Cut p95 page load from 4.2s to 1.1s via rendering strategy and edge caching.) Tj ET
+BT /F1 10 Tf 54 502 Td (  Mentored 6 engineers and introduced an org-wide design review practice.) Tj ET
+
+BT /F1 12 Tf 54 462 Td (Full-Stack Developer - Studio Meridian \(Dhaka\)                 2021 - 2023) Tj ET
+BT /F1 10 Tf 54 442 Td (  Delivered 14 client projects end to end, from API design to deployment.) Tj ET
+BT /F1 10 Tf 54 422 Td (  Introduced Docker-based local environments that halved onboarding time.) Tj ET
+BT /F1 10 Tf 54 402 Td (  Built a shared component library now used across four product teams.) Tj ET
+
+BT /F1 12 Tf 54 362 Td (Backend Engineer - Coreline Systems \(Dhaka\)                    2019 - 2021) Tj ET
+BT /F1 10 Tf 54 342 Td (  Migrated a CodeIgniter monolith to Laravel with zero downtime.) Tj ET
+BT /F1 10 Tf 54 322 Td (  Rebuilt recurring billing around idempotent, replayable webhooks.) Tj ET
+BT /F1 10 Tf 54 302 Td (  Reduced infrastructure spend 27% by right-sizing containers and storage.) Tj ET
+
+BT /F1 12 Tf 54 262 Td (Freelance Web Developer - Independent \(Remote\)                  2017 - 2019) Tj ET
+BT /F1 10 Tf 54 242 Td (  Shipped 20+ projects with a 100% on-time delivery record.) Tj ET
+
+BT /F3 12 Tf 54 202 Td (SKILLS) Tj ET
+BT /F1 12 Tf 54 182 Td (Frontend: React, Next.js, TypeScript, Tailwind CSS, Vue.js, Accessibility) Tj ET
+BT /F1 12 Tf 54 162 Td (Backend:  PHP, Laravel, CodeIgniter, Node.js, MySQL, PostgreSQL, Redis) Tj ET
+BT /F1 12 Tf 54 142 Td (Platform: AWS, Docker, Kubernetes, Terraform, CI/CD, Observability) Tj ET
+
+BT /F3 12 Tf 54 102 Td (EDUCATION) Tj ET
+BT /F1 12 Tf 54 82 Td (B.Sc. Computer Science & Engineering - Example University        2013 - 2017) Tj ET
+BT /F1 12 Tf 54 62 Td (AWS Certified Solutions Architect - Associate                  2023) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000000331 00000 n 
+0000000406 00000 n 
+0000000481 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3094
+%%EOF
