@@ -54,7 +54,7 @@ Replace the SVGs in `public/projects/`, or update `project.image` in `data/proje
 
 ## Sections included
 
-Hero · About · Skills · Selected Work · Experience · Services · Testimonials · Insights · Contact — plus a résumé download in the hero and footer, and a `/insights/[slug]` route for each blog preview.
+Hero · About · Skills · Selected Work · Experience · Services · Insights · Contact — plus a résumé download in the hero and footer, and a `/insights/[slug]` route for each blog preview.
 
 ---
 
@@ -68,7 +68,7 @@ The form posts to `src/app/api/contact/route.ts`, which validates with Zod, appl
 ```bash
 # .env.local
 RESEND_API_KEY=re_xxx
-CONTACT_TO_EMAIL=you@example.com
+CONTACT_TO_EMAIL=nayeem214004@gmail.com
 CONTACT_FROM_EMAIL="Portfolio <onboarding@resend.dev>"
 NEXT_PUBLIC_SITE_URL=https://your-domain.com
 ```
@@ -122,10 +122,13 @@ On Vercel, set `NEXT_PUBLIC_SITE_URL`, `RESEND_API_KEY` and `CONTACT_TO_EMAIL` i
 
 ---
 
-## Regenerating placeholder assets
+## Regenerating assets
 
 ```bash
 node scripts/generate-assets.mjs    # project thumbnail SVGs
-node scripts/generate-resume.mjs     # placeholder public/resume.pdf
+node scripts/generate-resume.mjs     # text-only public/resume.pdf
 node scripts/visual-check.mjs        # screenshot + a11y audit (needs a running server)
 ```
+
+`public/resume.pdf` currently holds the original `Nayeem-Hossain.pdf` résumé. Running
+`generate-resume.mjs` overwrites it with a plain-text version of the same details.

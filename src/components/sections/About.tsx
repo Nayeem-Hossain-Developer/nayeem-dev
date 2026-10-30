@@ -8,23 +8,23 @@ import { ButtonLink } from "@/components/ui/Button";
 const pillars = [
   {
     icon: Code2,
-    title: "Typed, tested code",
-    body: "Strict TypeScript on the front, disciplined PHP on the back. Tests guard the parts that would hurt if they broke.",
+    title: "Clean data models first",
+    body: "Eloquent relationships, migrations and validation designed before the screens. The schema is the part that is expensive to change later.",
   },
   {
     icon: Layers,
-    title: "Designed as a system",
-    body: "Models, contracts and data flow are decided before pixels. The result survives the third round of new requirements.",
+    title: "SaaS that isolates tenants",
+    body: "Multi-tenant Laravel products where each organisation gets its own data, its own roles and its own space inside one codebase.",
   },
   {
     icon: Rocket,
-    title: "Shipped, not shelved",
-    body: "CI pipelines, staging environments and a deploy command. Work lands in production, not in a branch.",
+    title: "Shipped to production",
+    body: "Git, CI/CD and a repeatable deployment on AWS. Work lands on a live URL, not in a branch that never merges.",
   },
   {
     icon: Workflow,
-    title: "Operations included",
-    body: "Logs, metrics, alerts and runbooks. I build for the on-call engineer who inherits it six months later.",
+    title: "Built to be extended",
+    body: "Readable code, sensible naming and documentation that matches reality — so the next developer can add features without a rewrite.",
   },
 ];
 
@@ -49,14 +49,14 @@ export function About() {
             <div className="space-y-5 text-base leading-relaxed text-muted">
               <p className="text-lg leading-relaxed text-fg/90">
                 I&rsquo;m {siteConfig.name}, a {siteConfig.role.toLowerCase()} with{" "}
-                {siteConfig.yearsExperience}+ years spent on products that had to work on a real
-                Tuesday, not just in a design file.
+                {siteConfig.yearsExperience}+ years spent building products that had to work on a
+                real Tuesday, not just in a design file.
               </p>
               <p>
-                My work sits where React and PHP meet. I&rsquo;ve spent years turning Laravel
-                services into APIs that frontends can love, pushing Next.js apps to the edge,
-                containerising everything that used to be deployed by a hopeful SSH command, and
-                wiring AWS so that scaling is a setting rather than a panic.
+                My work sits where Laravel meets the browser. I&rsquo;ve spent years building
+                multi-tenant SaaS platforms, HR and attendance systems, multi-vendor marketplaces
+                and point of sale software — backing them with Laravel and PHP, then pairing them
+                with Next.js and Vue interfaces that stay fast on a slow connection.
               </p>
               <p>
                 I care about the unglamorous parts: readable code, honest estimates, migrations

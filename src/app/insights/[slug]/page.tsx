@@ -76,17 +76,19 @@ export default async function InsightPage({ params }: { params: Promise<Params> 
       </header>
 
       <div className="glass mt-12 rounded-[var(--radius-card)] p-7 sm:p-10">
-        <p className="text-base leading-relaxed text-muted">
-          This is a placeholder article body. Replace the content of{" "}
-          <code className="rounded bg-white/[0.06] px-1.5 py-0.5 font-mono text-sm text-cyan-300">
-            src/app/insights/[slug]/page.tsx
-          </code>{" "}
-          with your published piece — or point the card links in{" "}
-          <code className="rounded bg-white/[0.06] px-1.5 py-0.5 font-mono text-sm text-cyan-300">
-            data/posts.ts
-          </code>{" "}
-          at your real blog.
-        </p>
+        <div className="space-y-5">
+          {(post.body ?? []).map((paragraph) => (
+            <p key={paragraph} className="text-base leading-relaxed text-muted">
+              {paragraph}
+            </p>
+          ))}
+          {post.body?.length ? null : (
+            <p className="text-base leading-relaxed text-muted">
+              This article is being written. Check back soon, or get in touch if you would like to
+              hear the short version.
+            </p>
+          )}
+        </div>
       </div>
 
       <footer className="mt-12 border-t border-white/10 pt-8">

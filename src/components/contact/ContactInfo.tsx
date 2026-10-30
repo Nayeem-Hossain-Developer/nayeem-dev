@@ -13,7 +13,7 @@ export function ContactInfo() {
           className="group flex items-start gap-4 rounded-2xl border border-white/8 bg-white/[0.03] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-violet-400/30 hover:bg-white/[0.05]"
         >
           <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500/25 to-cyan-400/15 font-mono text-xs font-semibold text-cyan-300">
-            {channel.label.slice(0, 2).toUpperCase()}
+            {channel.badge}
           </span>
           <span>
             <span className="block text-xs uppercase tracking-[0.16em] text-faint">

@@ -14,7 +14,7 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 const stats = [
   { value: `${siteConfig.yearsExperience}+`, label: "Years shipping" },
   { value: `${siteConfig.projectsShipped}+`, label: "Projects delivered" },
-  { value: `${siteConfig.teamsLed}`, label: "Engineers mentored" },
+  { value: `${siteConfig.teamsLed}`, label: "Teams worked with" },
 ];
 
 export function Hero() {
@@ -44,11 +44,11 @@ export function Hero() {
               transition={{ duration: 0.75, ease: EASE, delay: 0.08 }}
               className="mt-7 font-display text-[2.6rem] font-semibold leading-[1.03] text-fg sm:text-6xl lg:text-[4.25rem]"
             >
-              Full-stack engineering
+              Laravel &amp; Next.js
               <br />
-              with an{" "}
+              products, built{" "}
               <span className="relative inline-block">
-                <span className="text-gradient">eye for craft</span>
+                <span className="text-gradient">end to end</span>
                 <svg
                   aria-hidden="true"
                   viewBox="0 0 300 20"
@@ -64,7 +64,7 @@ export function Hero() {
                   />
                 </svg>
               </span>{" "}
-              and an obsession for shipping.
+              and shipped to production.
             </motion.h1>
 
             <motion.p
@@ -152,15 +152,15 @@ export function Hero() {
                     Currently
                   </p>
                   <p className="mt-3 font-display text-2xl font-semibold leading-tight text-fg">
-                    Architecting a realtime analytics platform
+                    Building Laravel &amp; Next.js web products
                   </p>
                 </div>
 
                 <div className="relative space-y-3">
                   {[
-                    { label: "Frontend", value: "Next.js · React · Tailwind", accent: "from-violet-400 to-violet-600" },
-                    { label: "Backend", value: "Laravel · PHP · Node", accent: "from-cyan-400 to-cyan-600" },
-                    { label: "Platform", value: "AWS · Docker · Terraform", accent: "from-pink-400 to-pink-600" },
+                    { label: "Frontend", value: "Next.js · Vue.js · Bootstrap", accent: "from-violet-400 to-violet-600" },
+                    { label: "Backend", value: "Laravel · PHP · CodeIgniter", accent: "from-cyan-400 to-cyan-600" },
+                    { label: "Platform", value: "AWS · Docker · CI/CD", accent: "from-pink-400 to-pink-600" },
                   ].map((row) => (
                     <div
                       key={row.label}
@@ -191,8 +191,8 @@ export function Hero() {
               aria-hidden="true"
               className="animate-float absolute -bottom-6 -left-6 hidden rounded-2xl border border-white/10 bg-ink-900/90 px-4 py-3 backdrop-blur-xl sm:block"
             >
-              <p className="text-[0.65rem] uppercase tracking-[0.18em] text-faint">Deploy status</p>
-              <p className="mt-1 font-display text-sm font-semibold text-emerald-300">All systems healthy</p>
+              <p className="text-[0.65rem] uppercase tracking-[0.18em] text-faint">Availability</p>
+              <p className="mt-1 font-display text-sm font-semibold text-emerald-300">Open to new projects</p>
             </div>
           </motion.div>
         </div>

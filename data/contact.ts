@@ -1,20 +1,23 @@
 export const contactChannels = [
   {
     label: "Email",
-    value: "hello@example.com",
-    href: "mailto:hello@example.com",
+    badge: "MAIL",
+    value: "nayeem214004@gmail.com",
+    href: "mailto:nayeem214004@gmail.com",
     description: "Best for detailed briefs. I reply within one business day.",
   },
   {
     label: "Phone",
-    value: "+880 1700 000000",
-    href: "tel:+8801700000000",
+    badge: "CALL",
+    value: "+880 1533-142326",
+    href: "tel:+8801533142326",
     description: "Available for scheduled calls and urgent production issues.",
   },
   {
     label: "Location",
-    value: "Dhaka, Bangladesh",
-    href: "https://www.openstreetmap.org/search?query=Dhaka%2C%20Bangladesh",
+    badge: "LOC",
+    value: "Mogbazar, Dhaka, Bangladesh",
+    href: "https://www.openstreetmap.org/search?query=Mogbazar%2C%20Dhaka%2C%20Bangladesh",
     description: "Working remotely across UTC+6 with flexible overlap for EU and US teams.",
   },
 ];

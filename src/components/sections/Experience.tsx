@@ -1,4 +1,5 @@
 import { education, experience } from "@data/experience";
+import { siteConfig } from "@data/site";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
@@ -11,7 +12,7 @@ export function Experience() {
             eyebrow="Experience"
             title={
               <>
-                Eight years of{" "}
+                {siteConfig.yearsExperience} years of{" "}
                 <span className="text-gradient-soft">building, breaking, and rebuilding better.</span>
               </>
             }
@@ -86,8 +87,8 @@ export function Experience() {
 
               <div className="mt-8 border-t border-white/10 pt-6">
                 <p className="text-sm leading-relaxed text-muted">
-                  Continuously learning — currently exploring distributed tracing, local-first
-                  architectures and the ergonomics of AI-assisted development tooling.
+                  Continuously learning — currently deepening my Laravel SaaS architecture, Shopify
+                  app development and the deployment tooling that keeps a product on AWS.
                 </p>
               </div>
             </aside>

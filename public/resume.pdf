@@ -6,55 +6,142 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.32 841.92] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 7 0 obj
-<< /Length 2561 >>
+<< /Length 9188 >>
 stream
-BT /F2 20 Tf 54 742 Td (NAYEEM AHMED) Tj ET
-BT /F1 12 Tf 54 722 Td (Full-Stack Developer) Tj ET
-BT /F1 12 Tf 54 702 Td (hello@example.com  |  +880 1700 000000  |  Dhaka, Bangladesh  |  github.com/yourhandle) Tj ET
-
-BT /F3 12 Tf 54 662 Td (PROFILE) Tj ET
-BT /F1 12 Tf 54 642 Td (Full-stack developer with 8+ years building production web platforms across the) Tj ET
-BT /F1 12 Tf 54 622 Td (React/Next.js and Laravel/PHP ecosystems, deployed on AWS with Docker.) Tj ET
-
-BT /F3 12 Tf 54 582 Td (EXPERIENCE) Tj ET
-BT /F1 12 Tf 54 562 Td (Senior Full-Stack Engineer - Northwind Labs \(Remote\)            2023 - Present) Tj ET
-BT /F1 10 Tf 54 542 Td (  Architected a Laravel-to-event-pipeline processing 1M events/minute.) Tj ET
-BT /F1 10 Tf 54 522 Td (  Cut p95 page load from 4.2s to 1.1s via rendering strategy and edge caching.) Tj ET
-BT /F1 10 Tf 54 502 Td (  Mentored 6 engineers and introduced an org-wide design review practice.) Tj ET
-
-BT /F1 12 Tf 54 462 Td (Full-Stack Developer - Studio Meridian \(Dhaka\)                 2021 - 2023) Tj ET
-BT /F1 10 Tf 54 442 Td (  Delivered 14 client projects end to end, from API design to deployment.) Tj ET
-BT /F1 10 Tf 54 422 Td (  Introduced Docker-based local environments that halved onboarding time.) Tj ET
-BT /F1 10 Tf 54 402 Td (  Built a shared component library now used across four product teams.) Tj ET
-
-BT /F1 12 Tf 54 362 Td (Backend Engineer - Coreline Systems \(Dhaka\)                    2019 - 2021) Tj ET
-BT /F1 10 Tf 54 342 Td (  Migrated a CodeIgniter monolith to Laravel with zero downtime.) Tj ET
-BT /F1 10 Tf 54 322 Td (  Rebuilt recurring billing around idempotent, replayable webhooks.) Tj ET
-BT /F1 10 Tf 54 302 Td (  Reduced infrastructure spend 27% by right-sizing containers and storage.) Tj ET
-
-BT /F1 12 Tf 54 262 Td (Freelance Web Developer - Independent \(Remote\)                  2017 - 2019) Tj ET
-BT /F1 10 Tf 54 242 Td (  Shipped 20+ projects with a 100% on-time delivery record.) Tj ET
-
-BT /F3 12 Tf 54 202 Td (SKILLS) Tj ET
-BT /F1 12 Tf 54 182 Td (Frontend: React, Next.js, TypeScript, Tailwind CSS, Vue.js, Accessibility) Tj ET
-BT /F1 12 Tf 54 162 Td (Backend:  PHP, Laravel, CodeIgniter, Node.js, MySQL, PostgreSQL, Redis) Tj ET
-BT /F1 12 Tf 54 142 Td (Platform: AWS, Docker, Kubernetes, Terraform, CI/CD, Observability) Tj ET
-
-BT /F3 12 Tf 54 102 Td (EDUCATION) Tj ET
-BT /F1 12 Tf 54 82 Td (B.Sc. Computer Science & Engineering - Example University        2013 - 2017) Tj ET
-BT /F1 12 Tf 54 62 Td (AWS Certified Solutions Architect - Associate                  2023) Tj ET
+BT 18 16 31 /F3 22 Tf 0 Tc 48.00 793.92 Td (Md. Nayeem Hossain) Tj ET
+BT 124 58 237 /F2 11 Tf 0 Tc 48.00 775.92 Td (Full Stack Web Developer) Tj ET
+BT 74 69 96 /F1 9 Tf 0 Tc 48.00 759.92 Td (Full stack web developer building Laravel and Next.js applications  multi-tenant SaaS platforms, HRM systems,) Tj ET
+BT 74 69 96 /F1 9 Tf 0 Tc 48.00 748.42 Td (multi-vendor e-commerce, POS and logistics software deployed on AWS.) Tj ET
+BT 74 69 96 /F1 8.5 Tf 0 Tc 48.00 728.92 Td (nayeem214004@gmail.com   ·   +880 1533-142326   ·   Mogbazar, Dhaka, Bangladesh   ·   github.com/Nayeem-Hossain-Developer) Tj ET
+221 216 236 RG 0.8 w 48.00 718.92 m 547.32 718.92 l S
+BT 124 58 237 /F3 9 Tf 0 Tc 48.00 694.92 Td (W O R K   E X P E R I E N C E) Tj ET
+221 216 236 RG 0.8 w 48.00 687.92 m 312.00 687.92 l S
+BT 18 16 31 /F2 9.6 Tf 0 Tc 48.00 674.92 Td (Laravel Developer) Tj ET
+BT 125 118 153 /F1 8.5 Tf 0 Tc 235.50 674.92 Td (Jan 2024  Present) Tj ET
+BT 8 145 178 /F2 9 Tf 0 Tc 48.00 662.92 Td (SmartWebSource) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 650.92 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 650.92 Td (Build and maintain Laravel back ends and Next.js front) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 640.12 Td (ends for live client products.) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 629.32 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 629.32 Td (Model databases, queues and third-party integrations) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 618.52 Td (behind business-critical workflows.) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 607.72 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 607.72 Td (Review and extend existing codebases so releases stay) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 596.92 Td (predictable.) Tj ET
+BT 18 16 31 /F2 9.6 Tf 0 Tc 48.00 574.12 Td (Laravel Developer) Tj ET
+BT 125 118 153 /F1 8.5 Tf 0 Tc 231.25 574.12 Td (Jun 2022  Nov 2023) Tj ET
+BT 8 145 178 /F2 9 Tf 0 Tc 48.00 562.12 Td (Wanit) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 550.12 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 550.12 Td (Delivered custom Laravel features, external API) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 539.32 Td (integrations and deployments.) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 528.52 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 528.52 Td (Worked directly with clients from requirement through to) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 517.72 Td (shipped release.) Tj ET
+BT 18 16 31 /F2 9.6 Tf 0 Tc 48.00 494.92 Td (Laravel Developer) Tj ET
+BT 125 118 153 /F1 8.5 Tf 0 Tc 231.25 494.92 Td (Mar 2022  May 2023) Tj ET
+BT 8 145 178 /F2 9 Tf 0 Tc 48.00 482.92 Td (Marhaba) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 470.92 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 470.92 Td (Developed Laravel applications and SaaS products serving) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 460.12 Td (multiple organisations.) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 449.32 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 449.32 Td (Implemented multi-tenant data isolation, roles and) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 438.52 Td (subscription handling.) Tj ET
+BT 18 16 31 /F2 9.6 Tf 0 Tc 48.00 415.72 Td (Trainer, Web Design & Development) Tj ET
+BT 125 118 153 /F1 8.5 Tf 0 Tc 231.25 415.72 Td (Feb 2020  Jun 2021) Tj ET
+BT 8 145 178 /F2 9 Tf 0 Tc 48.00 403.72 Td (HTi Computer Education) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 391.72 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 391.72 Td (Taught HTML, CSS, JavaScript and responsive web design to) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 380.92 Td (students.) Tj ET
+BT 124 58 237 /F1 8.6 Tf 0 Tc 48.00 370.12 Td () Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 370.12 Td (Guided class projects from static pages through to working) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 58.00 359.32 Td (web applications.) Tj ET
+BT 124 58 237 /F3 9 Tf 0 Tc 48.00 336.52 Td (E D U C A T I O N) Tj ET
+221 216 236 RG 0.8 w 48.00 329.52 m 312.00 329.52 l S
+BT 18 16 31 /F2 9.3 Tf 0 Tc 48.00 316.52 Td (B.Sc. in Computer Science & Engineering) Tj ET
+BT 8 145 178 /F1 8.8 Tf 0 Tc 48.00 305.02 Td (Dhaka International University) Tj ET
+BT 125 118 153 /F1 8.5 Tf 0 Tc 265.25 305.02 Td (2021  2024) Tj ET
+BT 18 16 31 /F2 9.3 Tf 0 Tc 48.00 289.02 Td (Diploma in Computer) Tj ET
+BT 8 145 178 /F1 8.8 Tf 0 Tc 48.00 277.52 Td (Naogaon Polytechnic Institute) Tj ET
+BT 125 118 153 /F1 8.5 Tf 0 Tc 265.25 277.52 Td (2015  2019) Tj ET
+BT 124 58 237 /F3 9 Tf 0 Tc 330.00 694.92 Td (S K I L L S) Tj ET
+221 216 236 RG 0.8 w 330.00 687.92 m 547.32 687.92 l S
+BT 18 16 31 /F2 9 Tf 0 Tc 330.00 674.92 Td (Frontend) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 330.00 662.92 Td (Bootstrap · JavaScript · jQuery · AJAX · Tailwind) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 330.00 652.12 Td (CSS · TypeScript · Vue.js · React JS · Next.js ·) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 330.00 641.32 Td (Inertia) Tj ET
+BT 18 16 31 /F2 9 Tf 0 Tc 330.00 626.52 Td (Backend) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 330.00 614.52 Td (PHP · Laravel · CodeIgniter · Shopify App) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 330.00 603.72 Td (Development · MySQL) Tj ET
+BT 18 16 31 /F2 9 Tf 0 Tc 330.00 588.92 Td (Others) Tj ET
+BT 74 69 96 /F1 8.6 Tf 0 Tc 330.00 576.92 Td (Docker · Git · CI/CD · AWS · Linux) Tj ET
+BT 124 58 237 /F3 9 Tf 0 Tc 330.00 554.12 Td (S E L E C T E D   P R O J E C T S) Tj ET
+221 216 236 RG 0.8 w 330.00 547.12 m 547.32 547.12 l S
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 534.12 Td (01.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 534.12 Td (Lead Calculators) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 523.62 Td (Next.js, Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 421.60 523.62 Td (https://app.leadcalculators.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 510.62 Td (02.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 510.62 Td (HRM) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 500.12 Td (Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 384.70 500.12 Td (https://hrisplus.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 487.12 Td (03.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 487.12 Td (Multi Vendor E-commerce) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 476.62 Td (Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 384.70 476.62 Td (https://atlantisdecora.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 463.62 Td (04.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 463.62 Td (School, Course & Tuition Management) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 453.12 Td (Laravel SaaS) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 405.20 453.12 Td (https://app.stution.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 440.12 Td (05.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 440.12 Td (Event Management System) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 429.62 Td (Laravel SaaS) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 405.20 429.62 Td (https://reunion.com.bd) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 416.62 Td (06.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 416.62 Td (Task Management System) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 406.12 Td (Laravel SaaS) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 405.20 406.12 Td (https://uat.epikdesk.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 393.12 Td (07.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 393.12 Td (Classifier Ads) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 382.62 Td (Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 384.70 382.62 Td (https://classifier-ads.rkmahbub.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 369.62 Td (08.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 369.62 Td (Courier Management) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 359.12 Td (Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 384.70 359.12 Td (https://courrier.mindconfirmation.site) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 346.12 Td (09.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 346.12 Td (Human Resource Management) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 335.62 Td (Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 384.70 335.62 Td (https://hrm.bkpbd.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 322.62 Td (10.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 322.62 Td (Tour Management) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 312.12 Td (Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 384.70 312.12 Td (https://demo.tourbite.com.bd) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 299.12 Td (11.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 299.12 Td (Single Vendor E-commerce) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 288.62 Td (Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 384.70 288.62 Td (https://www.krabegroup.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 275.62 Td (12.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 275.62 Td (Point of Sale \(POS\)) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 265.12 Td (CodeIgniter) Tj ET
+BT 8 145 178 /F1 8 Tf 0 Tc 348.00 255.12 Td (https://pos.aestheticexcellenceltd.com) Tj ET
+BT 125 118 153 /F2 8.6 Tf 0 Tc 330.00 242.12 Td (13.) Tj ET
+BT 18 16 31 /F2 8.8 Tf 0 Tc 348.00 242.12 Td (Fishery Management System) Tj ET
+BT 125 118 153 /F1 8.2 Tf 0 Tc 348.00 231.62 Td (Laravel) Tj ET
+BT 8 145 178 /F1 8.2 Tf 0 Tc 384.70 231.62 Td (https://admin.gbiotechbd.org) Tj ET
+221 216 236 RG 0.8 w 48.00 204.62 m 547.32 204.62 l S
+BT 125 118 153 /F1 7.8 Tf 0 Tc 48.00 192.62 Td (Full Stack Web Developer  ·  Laravel  ·  Next.js  ·  AWS  ·  Docker) Tj ET
 endstream
 endobj
 xref
@@ -63,12 +150,12 @@ xref
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000261 00000 n 
-0000000331 00000 n 
-0000000406 00000 n 
-0000000481 00000 n 
+0000000267 00000 n 
+0000000364 00000 n 
+0000000466 00000 n 
+0000000568 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-3094
+9808
 %%EOF

@@ -71,7 +71,7 @@ export default function OpengraphImage() {
             paddingTop: "28px",
           }}
         >
-          <div>Next.js · React · Laravel · AWS · Docker</div>
+          <div>Next.js · Laravel · PHP · Vue.js · AWS</div>
           <div style={{ color: "#22d3ee" }}>{siteConfig.location.split("·")[0].trim()}</div>
         </div>
       </div>

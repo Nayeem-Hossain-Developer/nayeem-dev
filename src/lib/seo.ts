@@ -32,7 +32,7 @@ export function buildMetadata({
       card: "summary_large_image",
       title,
       description,
-      creator: "@yourhandle",
+      creator: "@Nayeem-Hossain-Developer",
     },
   };
 }

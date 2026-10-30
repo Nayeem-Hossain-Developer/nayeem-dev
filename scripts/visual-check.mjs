@@ -23,9 +23,8 @@ for (const [name, id] of [
   ["04-work", "work"],
   ["05-experience", "experience"],
   ["06-services", "services"],
-  ["07-testimonials", "testimonials"],
-  ["08-insights", "insights"],
-  ["09-contact", "contact"],
+  ["07-insights", "insights"],
+  ["08-contact", "contact"],
 ]) {
   await page.evaluate((sectionId) => {
     document.getElementById(sectionId)?.scrollIntoView({ behavior: "instant", block: "start" });

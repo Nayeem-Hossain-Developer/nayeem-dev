@@ -7,31 +7,31 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: "Web Application Engineering",
+    title: "Laravel Application Development",
     description:
-      "Full-cycle product builds with Next.js and Laravel — typed APIs, thoughtful UX and code that stays maintainable after launch.",
-    deliverables: ["Architecture & scope", "API + UI implementation", "CI/CD and handover"],
+      "Custom Laravel products built end to end — data modelling, REST APIs, admin panels and the front-end screens that sit on top of them.",
+    deliverables: ["Data model & API design", "Admin panel + UI", "Deployment & handover"],
     accent: "violet",
   },
   {
-    title: "API & Backend Systems",
+    title: "Multi-Tenant SaaS Platforms",
     description:
-      "Reliable service layers with clean contracts, queued processing, observability and documentation your team can actually use.",
-    deliverables: ["Service design", "Auth & rate limiting", "OpenAPI documentation"],
+      "Laravel SaaS products where several organisations share one codebase but none of their data — tenant isolation, roles and subscriptions handled properly.",
+    deliverables: ["Tenant isolation strategy", "Roles, plans & billing", "Onboarding flow"],
     accent: "cyan",
   },
   {
-    title: "Cloud & DevOps",
+    title: "E-commerce & POS Systems",
     description:
-      "Infrastructure as code, containerised workloads and automated deployments that make releases boring and repeatable.",
-    deliverables: ["Docker & IaC", "Zero-downtime deploys", "Monitoring & alerting"],
+      "Marketplaces, single-vendor stores and point of sale systems — catalogues, carts, checkout, stock and receipts that keep working under a busy counter.",
+    deliverables: ["Catalogue & checkout", "Stock & order tracking", "Receipts & reporting"],
     accent: "pink",
   },
   {
-    title: "Performance & Scale",
+    title: "Frontend & Integration Work",
     description:
-      "Audits and rewrites that turn sluggish applications into fast ones — measured with Core Web Vitals, not guesses.",
-    deliverables: ["Performance audit", "Caching & rendering strategy", "Load testing"],
+      "Next.js and Vue interfaces over Laravel APIs, plus Shopify app development and third-party integrations wired into your existing systems.",
+    deliverables: ["Next.js / Vue interface", "Shopify apps & webhooks", "Third-party integrations"],
     accent: "emerald",
   },
 ];
